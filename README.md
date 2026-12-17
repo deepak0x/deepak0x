@@ -9,7 +9,7 @@
 </p>
 
 <p align="left">
-  ├─ &nbsp;Currently exploring <b>MCP servers</b> and <b>agent orchestration</b><br/><br/>
+  ├─ &nbsp;Currently exploring <b>Automations</b> and <b>Agent Orchestration</b><br/><br/>
   ├─ &nbsp;Reach me at <a href="mailto:deepak1@me.iitr.ac.in"><b>deepak1@me.iitr.ac.in</b></a><br/><br/>
   └─ &nbsp;Portfolio &nbsp;→&nbsp; <a href="https://deepak0x.is-a.dev/"><b>deepak0x.is-a.dev</b></a>
 </p>
